@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi there 👋, I'm Musa Adam Babatunde
 
-<!--
-**Herdham/Herdham** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineer • Python Developer • Open Source Builder
 
-Here are some ideas to get you started:
+I'm passionate about building software from scratch and understanding how systems work under the hood.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently building **Habab**, a lightweight Python web framework, alongside projects focused on trading analytics, developer tools, and scalable web applications.
+
+## 🚀 About Me
+
+- 🇳🇬 Based in Nigeria
+- 🐍 Python Developer
+- ⚙️ Interested in System-Level Engineering
+- 🌐 Backend & Web Framework Development
+- 📖 Always learning how software works internally
+- ❤️ Open Source Enthusiast
+
+## 🎯 Current Focus
+
+I'm currently working on:
+
+- 🚀 Habab
+- 📊 PropSafe
+- 🔍 siftx
+- 🌍 Bacbok
+
+I'm also studying:
+
+- Python Internals
+- Distributed Systems
+- Networking
+- Operating Systems
+- Java
+- Rust
