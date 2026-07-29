@@ -1,5 +1,9 @@
 # Hi there 👋, I'm Musa Adam Babatunde
 
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=E50914&center=true&vCenter=true&width=700&lines=Software+Engineer;Building+Habab;Python+Developer;Open+Source+Builder;System-Level+Engineering" />
+</p>
+
 ### Software Engineer • Python Developer • Open Source Builder
 
 <p align="left">
