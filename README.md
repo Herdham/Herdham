@@ -14,8 +14,6 @@
 
 I'm passionate about building software from scratch and understanding how systems work under the hood.
 
-Currently building **Habab**, a lightweight Python web framework, alongside projects focused on trading analytics, developer tools, and scalable web applications.
-
 ## 🚀 About Me
 
 - 🇳🇬 Based in Nigeria
@@ -24,6 +22,42 @@ Currently building **Habab**, a lightweight Python web framework, alongside proj
 - 🌐 Backend & Web Framework Development
 - 📖 Always learning how software works internally
 - ❤️ Open Source Enthusiast
+
+## 🚀 Current Project
+
+### Habab Framework
+
+A lightweight Python web framework focused on simplicity, speed and developer experience.
+
+👉 Documentation:
+https://habab-docs.vercel.app
+
+👉 PyPI:
+https://pypi.org/project/habab/
+
+👉 GitHub:
+https://github.com/Herdham/habab
+
+Currently building **Habab**, a lightweight Python web framework, alongside projects focused on trading analytics, developer tools, and scalable web applications.
+
+## ⭐ Featured Projects
+
+| Project | Description |
+|---------|-------------|
+| Habab | Lightweight Python Web Framework |
+| PropSafe | Trading Journal for Forex Traders |
+| Bacbok | Social Media Platform |
+| siftx | Command Line Search Tool |
+
+## 📈 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=Herdham&show_icons=true&theme=tokyonight)
+
+![](https://github-readme-streak-stats.herokuapp.com/?user=Herdham&theme=tokyonight)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Herdham&layout=compact&theme=tokyonight)
+
+![](https://komarev.com/ghpvc/?username=Herdham&style=for-the-badge)
 
 ## 🎯 Current Focus
 
