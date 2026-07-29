@@ -76,3 +76,7 @@ I'm also studying:
 - Operating Systems
 - Java
 - Rust
+
+---
+
+⭐ Building software from scratch • Learning every day • Sharing with the community
