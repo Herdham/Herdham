@@ -42,15 +42,13 @@ https://pypi.org/project/habab/
 👉 GitHub:
 https://github.com/Herdham/habab
 
-Currently building **Habab**, a lightweight Python web framework, alongside projects focused on trading analytics, developer tools, and scalable web applications.
+Currently building **Habab**, a lightweight Python web framework, alongside projects focused on developer tools, and scalable web applications.
 
 ## ⭐ Featured Projects
 
 | Project | Description |
 |---------|-------------|
 | Habab | Lightweight Python Web Framework |
-| PropSafe | Trading Journal for Forex Traders |
-| Bacbok | Social Media Platform |
 | siftx | Command Line Search Tool |
 
 ## 📈 GitHub Stats
@@ -67,18 +65,15 @@ Currently building **Habab**, a lightweight Python web framework, alongside proj
 
 I'm currently working on:
 
+- 🌐 Kobkart
 - 🚀 Habab
-- 📊 PropSafe
 - 🔍 siftx
-- 🌍 Bacbok
 
 I'm also studying:
 
 - Python Internals
 - Distributed Systems
 - Networking
-- Operating Systems
-- Java
 - Rust
 
 ---
