@@ -48,6 +48,7 @@ Currently building **Habab**, a lightweight Python web framework, alongside proj
 
 | Project | Description |
 |---------|-------------|
+| KobKart | An Installment Shopping platform |
 | Habab | Lightweight Python Web Framework |
 | siftx | Command Line Search Tool |
 
